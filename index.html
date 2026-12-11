@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Studio Convites</title>
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
@@ -18,15 +19,27 @@
 body {
   min-height: 100vh;
   background-color: #F1F1EF;
-  background-image: url('textura-fundo.jpg');
+
+  /* FOTO DE FUNDO */
+  background-image:
+    linear-gradient(
+      rgba(245,245,243,0.25),
+      rgba(245,245,243,0.25)
+    ),
+    url('foto-fundo.jpg');
+
   background-size: cover;
   background-position: center;
-  background-repeat: repeat;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
   font-family: 'DM Sans', sans-serif;
   color: #555752;
+
   display: flex;
   justify-content: center;
   align-items: center;
+
   padding: 30px 20px;
 }
 
@@ -37,7 +50,7 @@ body {
 }
 
 .header {
-  background: rgba(220, 221, 217, 0.88);
+  background: rgba(220,221,217,0.88);
   padding: 70px 25px;
   border-radius: 4px;
 }
@@ -70,7 +83,6 @@ h1 {
   color: #777A76;
   letter-spacing: 0.5px;
   line-height: 1.7;
-  margin-top: 0;
 }
 
 .content {
